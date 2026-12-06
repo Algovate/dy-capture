@@ -1,6 +1,13 @@
 # dy-capture
 
+[![npm version](https://img.shields.io/npm/v/dy-capture.svg)](https://www.npmjs.com/package/dy-capture)
+[![npm downloads](https://img.shields.io/npm/dm/dy-capture.svg)](https://www.npmjs.com/package/dy-capture)
+[![license](https://img.shields.io/npm/l/dy-capture.svg)](LICENSE)
+[![node](https://img.shields.io/node/v/dy-capture.svg)](https://www.npmjs.com/package/dy-capture)
+
 抖音直播录制与短视频下载命令行工具。
+
+已发布到 npm：[dy-capture](https://www.npmjs.com/package/dy-capture)。
 
 - **直播**：单房间录制、批量录制、持续监控，API / 浏览器 / 混合三种检测模式，FLV 与 HLS 录制，MP4 / TS / fMP4 输出，分段与自动重连。
 - **下载**：画质档位、分阶段重试、断点续传、Cookie、批量并发，以及 JSON 输出与约定退出码。
@@ -19,12 +26,16 @@
 
 ### npm（推荐）
 
+从 npmjs 安装：
+
 ```bash
 npm install -g dy-capture
 dy-capture --version
 ```
 
 也可以不安装直接运行：`npx dy-capture --help`。
+
+包页面与版本记录：[npmjs.com/package/dy-capture](https://www.npmjs.com/package/dy-capture)。
 
 ### 从源码构建
 
