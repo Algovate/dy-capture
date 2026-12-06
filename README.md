@@ -17,16 +17,22 @@
 
 ## 安装
 
+### npm（推荐）
+
+```bash
+npm install -g dy-capture
+dy-capture --version
+```
+
+也可以不安装直接运行：`npx dy-capture --help`。
+
+### 从源码构建
+
 ```bash
 git clone https://github.com/Algovate/dy-capture.git
 cd dy-capture
 npm install
 npm run build
-```
-
-可选：全局链接后可直接使用 `dy-capture` 命令。
-
-```bash
 npm link
 dy-capture --version
 ```
@@ -35,17 +41,19 @@ dy-capture --version
 
 ```bash
 # 1. 环境与契约自检
-node dist/cli.js doctor
+dy-capture doctor
 
 # 2. 录制直播间（record 是默认命令，可省略）
-node dist/cli.js 379595210124
+dy-capture 379595210124
 
 # 3. 下载短视频
-node dist/cli.js download 'https://v.douyin.com/xxxxxx/'
+dy-capture download 'https://v.douyin.com/xxxxxx/'
 
 # 4. 持续监控配置中的房间
-node dist/cli.js watch
+dy-capture watch
 ```
+
+从源码运行时把 `dy-capture` 替换为 `node dist/cli.js`。
 
 产物默认位置：录制在 `./output/recordings`，下载在 `./output/downloads`。
 

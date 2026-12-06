@@ -5,10 +5,15 @@
   "main": "dist/cli.js",
   "type": "module",
   "bin": {
-    "dy-capture": "./dist/cli.js"
+    "dy-capture": "dist/cli.js"
   },
+  "files": [
+    "dist",
+    "config"
+  ],
   "scripts": {
     "build": "tsc",
+    "prepack": "npm run build",
     "dev": "tsx src/cli.ts",
     "start": "node dist/cli.js",
     "lint": "eslint 'src/**/*.ts'",
